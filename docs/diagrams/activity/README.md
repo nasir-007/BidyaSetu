@@ -31,6 +31,11 @@ Original: [role-activities.jpg](role-activities.jpg) · [PDF](role-activities.pd
 
 ### 2.1 Parent: viewing child progress
 
+![Parent activity diagram](parent-activity.png)
+
+<details>
+<summary>Editable version (Mermaid)</summary>
+
 ```mermaid
 flowchart TD
     Start([Parent logs in]) --> A[Open Child Profile / Select Child]
@@ -41,7 +46,14 @@ flowchart TD
     E --> End([End])
 ```
 
+</details>
+
 ### 2.2 Teacher: taking attendance
+
+![Teacher activity diagram](teacher-activity.png)
+
+<details>
+<summary>Editable version (Mermaid)</summary>
 
 ```mermaid
 flowchart TD
@@ -57,7 +69,14 @@ flowchart TD
     N --> End([End])
 ```
 
+</details>
+
 ### 2.3 Admin: monitoring and managing data
+
+![Admin activity diagram](admin-activity.png)
+
+<details>
+<summary>Editable version (Mermaid)</summary>
 
 ```mermaid
 flowchart TD
@@ -70,3 +89,5 @@ flowchart TD
     B --> P[Provide DB Access for Separate Users]
     P --> End([End])
 ```
+
+</details>

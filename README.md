@@ -76,8 +76,8 @@ BidyaSetu/
 ├── docs/
 │   ├── srs/SRS.md              Software Requirements Specification
 │   ├── diagrams/
-│   │   ├── use-case/           Use case diagrams (PNG/JPG/PDF + Mermaid)
-│   │   └── activity/           Activity diagrams (PNG/JPG/PDF + Mermaid)
+│   │   ├── use-case/           System + per-role use case diagrams (PNG, PDF, Mermaid)
+│   │   └── activity/           System + per-role activity diagrams (PNG, PDF, Mermaid)
 │   └── lab-reports/            Lab 1–3 reports (.docx)
 └── README.md
 ```

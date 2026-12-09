@@ -44,6 +44,11 @@ Original: [role-use-cases.jpg](role-use-cases.jpg) · [PDF](role-use-cases.pdf)
 
 ### 2.1 Parent
 
+![Parent use case diagram](parent-use-case.png)
+
+<details>
+<summary>Editable version (Mermaid)</summary>
+
 ```mermaid
 flowchart LR
     Parent(["👤 Parent"])
@@ -60,7 +65,14 @@ flowchart LR
     Parent --- P1 & P2 & P3 & P4 & P5 & P6 & P7
 ```
 
+</details>
+
 ### 2.2 Teacher
+
+![Teacher use case diagram](teacher-use-case.png)
+
+<details>
+<summary>Editable version (Mermaid)</summary>
 
 ```mermaid
 flowchart LR
@@ -78,7 +90,14 @@ flowchart LR
     Teacher --- T1 & T2 & T3 & T4 & T5 & T6 & T7
 ```
 
+</details>
+
 ### 2.3 Admin
+
+![Admin use case diagram](admin-use-case.png)
+
+<details>
+<summary>Editable version (Mermaid)</summary>
 
 ```mermaid
 flowchart LR
@@ -95,5 +114,7 @@ flowchart LR
     end
     Admin --- A1 & A2 & A3 & A4 & A5 & A6 & A7
 ```
+
+</details>
 
 > Note: every use case also requires **Sign In / Log Out** (shown in the system diagram above).
